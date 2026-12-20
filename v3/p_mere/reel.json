@@ -1,0 +1,67 @@
+{
+ "style": "classic",
+ "name": "mere_exposure",
+ "cta": {
+  "keyword": "SONG"
+ },
+ "presenter": {
+  "skin": "fair",
+  "hair": "crop",
+  "hairColor": "black",
+  "beard": "none",
+  "beanie": false,
+  "cap": true,
+  "capColor": "#151515",
+  "capPatch": false,
+  "glasses": true,
+  "glassesStyle": "round",
+  "glassesColor": "#111111",
+  "glassesW": 6,
+  "top": "overshirt",
+  "topColor": "#2B2B30",
+  "innerColor": "#F6F5F1",
+  "accessories": [
+   "necklace"
+  ],
+  "face": "young",
+  "dock": {
+   "x": 870,
+   "y": 2045,
+   "s": 0.84
+  },
+  "beardColor": "black",
+  "sunglasses": false,
+  "freckles": false,
+  "blush": false,
+  "mole": false
+ },
+ "captions": {
+  "emphasize": [
+   "hated",
+   "love",
+   "1968",
+   "25",
+   "good",
+   "familiar",
+   "safe",
+   "exposure",
+   "listen",
+   "song"
+  ]
+ },
+ "theme": {
+  "accent": "#B8860B",
+  "paper": "#EBE8E7"
+ },
+ "ui": {
+  "sentLink": "here's the link"
+ },
+ "voice": {
+  "voice_id": "y0s2ExEMuum3muUnA6Zd",
+  "model": "eleven_v4"
+ },
+ "brand": "ASTRA DV",
+ "tagline": "free \u00b7 open source",
+ "music": "audio/bed.wav",
+ "tail": 0.6
+}

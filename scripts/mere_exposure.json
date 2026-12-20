@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "template": "t85_v1",
+ "format": "explainer",
+ "title": "Why you love the song you hated",
+ "hook_on_screen": "You hated this song at first.",
+ "keyword": "song",
+ "source_names": ["Robert Zajonc", "Zajonc"],
+ "beats": [
+  {"role": "hook", "template": "scene_hook", "line": "You hated this song at first.", "shows": "phone",
+   "at": {}, "p": {"setting": "street", "props": ["skyline"],
+     "characters": [{"name": "you", "accent": "headband", "face": "bored", "prop": "phone", "poses": [["start", "phone"]]}]}},
+  {"role": "body", "answers_hook": true, "template": "action", "line": "Then you heard it ten more times, and now you love it.", "shows": "cheer",
+   "at": {"act": "love"}, "p": {"setting": "home", "props": ["clock"], "actor": "you", "verb": "cheer",
+     "characters": [{"name": "you", "accent": "headband", "face": "smile", "prop": "phone", "poses": [["start", "phone"], ["love", "cheer"]]}]}},
+  {"role": "body", "template": "establish", "line": "In 1968, Robert Zajonc showed students made-up words, some once and some 25 times.",
+   "say": "In nineteen sixty-eight, Robert Zajonc showed students made-up words, some once and some twenty-five times.", "shows": "books",
+   "at": {"enter": "showed"}, "p": {"setting": "office", "props": ["desk", "books"], "label": "1968",
+     "characters": [{"name": "zajonc", "accent": "tie", "face": "calm", "prop": "scroll", "poses": [["start", "stand"], ["showed", "point"]]},
+                    {"name": "student", "accent": "cap", "face": "think", "poses": [["start", "sit"]]}]}},
+  {"role": "body", "template": "cause_effect", "line": "The words seen most were rated as meaning something good.", "shows": "scroll",
+   "at": {"b": "rated"}, "p": {
+     "a": {"setting": "office", "props": ["scroll"], "label": "SEEN ONCE", "characters": [{"name": "student", "accent": "cap", "face": "bored", "poses": [["start", "look"]]}]},
+     "b": {"setting": "office", "props": ["scroll"], "label": "SEEN 25 TIMES", "characters": [{"name": "student", "accent": "cap", "face": "smile", "poses": [["start", "cheer"]]}]}}},
+  {"role": "body", "template": "reaction", "line": "Nothing about the words changed, only how familiar they felt.", "shows": "think",
+   "at": {"react": "familiar"}, "p": {"setting": "office", "props": ["scroll"], "actor": "student", "react_pose": "think", "react_face": "think",
+     "characters": [{"name": "student", "accent": "cap", "face": "calm", "poses": [["start", "look"]]}]}},
+  {"role": "body", "template": "cause_effect", "line": "That happens because your brain reads familiar as safe, and safe as good.", "shows": "arrows",
+   "at": {"b": "safe", "c": "good"}, "p": {
+     "a": {"setting": "street", "props": ["arrows"], "label": "FAMILIAR", "characters": [{"name": "you", "accent": "headband", "face": "calm", "poses": [["start", "look"]]}]},
+     "b": {"setting": "home", "props": ["umbrella"], "label": "SAFE", "characters": [{"name": "you", "accent": "headband", "face": "calm", "poses": [["start", "stand"]]}]},
+     "c": {"setting": "garden", "props": ["sun", "flowers"], "label": "GOOD", "characters": [{"name": "you", "accent": "headband", "face": "smile", "poses": [["start", "cheer"]]}]}}},
+  {"role": "body", "template": "single_scene", "line": "It's called the mere exposure effect.", "shows": "books",
+   "at": {}, "p": {"setting": "temple", "props": ["books", "columns"], "label": "MERE EXPOSURE",
+     "characters": [{"name": "zajonc", "accent": "tie", "face": "calm", "prop": "book", "poses": [["start", "hold"]]}]}},
+  {"role": "takeaway", "template": "action", "line": "Before you reject something new today, give it a second listen.", "shows": "phone",
+   "at": {"act": "listen"}, "p": {"setting": "home", "props": ["clock"], "actor": "you", "verb": "phone",
+     "characters": [{"name": "you", "accent": "headband", "face": "think", "prop": "phone", "poses": [["start", "think"], ["listen", "phone"]]}]}},
+  {"role": "loop", "template": "scene_hook", "line": "Remember that song.", "shows": "phone", "at": {}, "p": {}}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "style": "classic",
+ "name": "mere_exposure",
+ "cta": {
+  "keyword": "SONG"
+ },
+ "presenter": false,
+ "captions": {
+  "emphasize": []
+ },
+ "theme": {
+  "paper": "#0E0E11",
+  "accent": "#FFD93D",
+  "ink2": "#F5F5F0",
+  "grain": 0.012
+ },
+ "ui": {
+  "sentLink": "here's the link"
+ },
+ "voice": {
+  "voice_id": "y0s2ExEMuum3muUnA6Zd",
+  "model": "eleven_v4"
+ },
+ "brand": "ASTRA DV",
+ "tagline": "free \u00b7 open source",
+ "chrome": false,
+ "tail": 0.6
+}
